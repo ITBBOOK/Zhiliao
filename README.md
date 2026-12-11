@@ -4,7 +4,8 @@
 > 当前版本：**v0.1.0**（Lite 免费版）· Windows 10 / 11 · x64
 
 ![书库](assets/library.png)
-
+![书库](assets/library1.png)
+![书库](assets/library2.png)
 ---
 
 ## 下载与安装
