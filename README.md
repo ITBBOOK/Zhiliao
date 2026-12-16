@@ -1,7 +1,7 @@
 # 知了阅读
 
 > 一款本地电子书阅读器，专为 **超星 PDG / PDZ** 书库设计，同时支持 PDF 与 ZIP / UVZ / RAR 压缩包。
-> 当前版本：**v0.1.0**（Lite 免费版）· Windows 10 / 11 · x64
+> 当前版本：**v0.1.0**（免费版）· Windows 10 / 11 · x64
 
 ![书库](assets/library.png)
 ![书库](assets/library1.png)
