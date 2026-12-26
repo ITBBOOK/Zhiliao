@@ -1,6 +1,5 @@
 # 知了阅读桌面版Windows-X64
-##### 知了阅读高级版功能请参考项目：
-https://github.com/ITBBOOK/ZhiLiao_Pro
+##### 知了阅读高级版功能请参考项目：https://github.com/ITBBOOK/ZhiLiao_Pro
 
 > 一款本地电子书阅读器，专为 **超星 PDG / PDZ** 书库设计，同时支持 PDF 与 ZIP / UVZ / RAR 压缩包,现已增加对Djvu,Epub的支持。
 > 当前版本：**v0.1.0**· Windows 10 / 11 · x64
